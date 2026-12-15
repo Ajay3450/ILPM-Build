@@ -2071,7 +2071,7 @@ Frigate_Orpheon.tlst - 11 tracks
 
 	Full Speed Ahead (FF XIII-2)
 	Final Fantasy/Full Speed Ahead (Final Fantasy XIII-2).brstm
-	Volume: 60
+	Volume: 52
 	Frequency: 40
 	Song delay: -1
 
@@ -2841,7 +2841,7 @@ Kongo_Jungle_64.tlst - 1 track
 	Frequency: 40
 
 ################
-Luigis_Mansion.tlst - 13 tracks
+Luigis_Mansion.tlst - 12 tracks
 
 	Air Waves (DELTARUNE)
 	DELTARUNE/Air Waves (DELTARUNE).brstm
@@ -2886,11 +2886,6 @@ Luigis_Mansion.tlst - 13 tracks
 	Oppression (Cave Story)
 	Cave Story/Oppression (Cave Story Arranged).brstm
 	Volume: 70
-	Frequency: 40
-
-	Ravaged (Jujutsu Kaisen)
-	Jujutsu Kaisen/Ravaged (Jujutsu Kaisen).brstm
-	Volume: 83
 	Frequency: 40
 
 	Rave in the Grave (Shantae & the Pirate's Curse)
@@ -3184,7 +3179,7 @@ Menu.tlst - 25 tracks
 
 	Flower Castle (DELTARUNE)
 	DELTARUNE/Flower Castle (DELTARUNE).brstm
-	Volume: 86
+	Volume: 90
 	Frequency: 40
 
 	Gestation (Cave Story Arranged)
@@ -3259,7 +3254,7 @@ Menu.tlst - 25 tracks
 
 	Redacted (Comb)
 	Various Artists/Redacted (Comb).brstm
-	Volume: 80
+	Volume: 85
 	Frequency: 10
 
 	Shop [Shrimp Kicks] (Splatoon)
@@ -3284,7 +3279,7 @@ Menu.tlst - 25 tracks
 
 	Theme Song (ToeJam & Earl in Panic on Funkotron)
 	ToeJam & Earl/Theme Song (ToeJam & Earl in Panic on Funkotron).brstm
-	Volume: 75
+	Volume: 72
 	Frequency: 40
 
 	To the Other Shore (Jujutsu Kaisen)
@@ -4152,7 +4147,7 @@ Pokemon_Stadium_2.tlst - 15 tracks
 
 	Battle! World Champion (ORAS)
 	Pokemon/Battle! World Champion (Pokemon Omega Ruby & Alpha Sapphire).brstm
-	Volume: 85
+	Volume: 75
 	Frequency: 40
 
 	Boss Battle (Pokemon Rumble)
