@@ -2,7 +2,7 @@
 PSA
 ################
 
-PSA edits for SipMastah, Motobug (x2), Wyld, & DHS7 Sonic trails by ilikepizza107
+PSA edits for SipMastah, Motobug (x2), influenza, Wyld, & DHS7 Sonic trails by ilikepizza107
  - Edited ef_sonic (Added Model Data [3], edited efls)
  - PSA Edited: Sub Routine 0x2E5AC
 
@@ -178,9 +178,10 @@ MARTH
 
 MR. GAME & WATCH
 16 - Rise GnW
-17 - Danphibia GnW
+17 - Danphibia GnW v2
 18 - Ellipsis GnW
 24 - Rise Judge GnW
+25 - Danphibia Judge GnW
 
 FALCO
 30 - Cardinal Falco by Kathrarg
@@ -207,7 +208,8 @@ META KNIGHT
 40 - Yuko MK by DHS7, with credit to ilikepizza107
 
 PIT
-21 - Star Classic Pit by ilikepizza107
+21 - influenza Pit by influenza
+22 - Star Classic Pit by ilikepizza107
 40 - Star Red Pit by SJS, Star, ilikepizza107
 41 - Star Green Pit by SJS, Star, ilikepizza107
 42 - Star Blue Pit by SJS, Star, ilikepizza107
@@ -312,7 +314,8 @@ SNAKE
 
 SONIC
 25 - SipMastah Sonic v2 by ilikpizza107
-26 - Motobug Sonic by Motobug
+26 - influenza Sonic by influenza
+27 - Motobug Sonic by Motobug
 35 - Motobug Sonic Sega Kid by Motobug
 40 - Wyld Sonic by Wyld
 45 - DHS7 Sonic by DHS7
