@@ -2845,7 +2845,7 @@ Luigis_Mansion.tlst - 12 tracks
 
 	Air Waves (DELTARUNE)
 	DELTARUNE/Air Waves (DELTARUNE).brstm
-	Volume: 107
+	Volume: 110
 	Frequency: 40
 
 	Amala Network (SMT 3)
